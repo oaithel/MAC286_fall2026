@@ -35,6 +35,22 @@ public class OurGraph <T> {
             System.out.println("Trying to add the same adjacent node twice");
         }
     }
+
+    public String DFS(T src){
+        //create a set of visited nodes
+        //create a stack and push src into it.
+        //create a string of visited nodes to return
+
+        //go into a loop for as long as stack is not empty
+            //pop n from stack
+            //if n is NOT visited
+                //visit n, add it to the string
+                //go through all neighbors of n
+                    //if neighbor is not visited, push it to stack
+        //end of loop return the string.
+
+    }
+
     public String toString(){
         String st = "";
         //get the keyset.
