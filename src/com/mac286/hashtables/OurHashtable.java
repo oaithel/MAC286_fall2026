@@ -105,4 +105,9 @@ public class OurHashtable <K extends Comparable<K>, T>{
         st += "}";
         return st;
     }
+    //TODO: HW implement get method (read the slides the algo is there)
+    public T get(K key){
+
+        return null;
+    }
 }
